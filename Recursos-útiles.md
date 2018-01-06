@@ -1,0 +1,1 @@
+* [NUKE - The Nearly Universal Kinematic Engine](https://vanadiumlabs.github.io/pypose/nuke-intro.html) (via [@jgvictores & @JavierIH](https://github.com/roboticslab-uc3m/kinematics-dynamics/issues/119#issuecomment-355685396))
