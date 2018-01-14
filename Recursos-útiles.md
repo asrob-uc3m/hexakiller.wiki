@@ -18,3 +18,10 @@
 ## Websockets
 * https://github.com/Links2004/arduinoWebSockets
 * https://www.youtube.com/watch?v=8ISbmQTbjDI
+
+# Wheeled bases (just in case)
+
+* https://hobbyking.com/en_us/dg012-bv-basic-version-4wd-multi-chassis-kit-with-four-rubber-wheels.html
+* https://hobbyking.com/en_us/dg012-atv-4wd-atv-multi-chassis-kit-with-four-rubber-tyres.html
+* https://hobbyking.com/en_us/dg012-tank-sv-standard-version-multi-chassis-kit-with-two-rubber-tracks.html
+* http://www.robotshop.com/en/mini-robotshop-rover-chassis-kit.html
