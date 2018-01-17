@@ -1,5 +1,5 @@
 # 2017
-### 17 de Enero de 2017
+### 17 de Enero de 2018
 En la reunión de hoy se han realizado las siguientes tareas:
 * [David](https://github.com/davidvelascogarcia) ha continuado con el modelado 3D y ensamblaje de las patas del Hexápodo. Se han adjuntado en el repositorio los componentes desarrollados del [proyecto](https://github.com/asrob-uc3m/hexakiller/tree/master/Hardware).
 ### 19 de Diciembre de 2017
