@@ -1,5 +1,3 @@
-# How to cook a tasty Orange Pi (e)
-
 **Nota:** el modelo concreto de placa que se describe aquí es una [Orange Pi Lite](https://linux-sunxi.org/Orange_Pi_Lite).
 
 ## Alimentación 
