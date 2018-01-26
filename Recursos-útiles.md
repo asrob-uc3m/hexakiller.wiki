@@ -19,6 +19,10 @@
 * https://github.com/Links2004/arduinoWebSockets
 * https://www.youtube.com/watch?v=8ISbmQTbjDI
 
+## HTML5 and gamepads
+* [HTML5 gamepad tester](http://html5gamepad.com/)
+* [Using the Gamepad API - MDN](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API/Using_the_Gamepad_API)
+
 # Wheeled bases (just in case)
 
 * https://hobbyking.com/en_us/dg012-bv-basic-version-4wd-multi-chassis-kit-with-four-rubber-wheels.html
