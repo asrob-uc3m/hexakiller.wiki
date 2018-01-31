@@ -1,4 +1,8 @@
 # 2017
+### 31 de Enero de 2018
+En la reunión de hoy se han realizado las siguientes tareas:
+* [David](https://github.com/David-Estevez) se estuvo pegando con YARP para que el dispositivo de lectura de batería funcionase, sin éxito. Al parecer, la implementación del wrapper de baterías en YARP no está del todo bien, y hay que corregirla para que nuestro código funcione correctamente.
+
 ### 17 de Enero de 2018
 En la reunión de hoy se han realizado las siguientes tareas:
 * [David](https://github.com/David-Estevez) consiguió avances en las issues [#4](https://github.com/asrob-uc3m/hexakiller/issues/4) y [#6](https://github.com/asrob-uc3m/hexakiller/issues/6) relativas a la lectura del nivel de batería.
