@@ -6,6 +6,8 @@ La Orange Pi se alimenta por el puerto jack a 5V. El USB hembra es un OTG y **NO
 ## Comunicación
 La Orange Pi emula un puerto serie a través del USB OTG. EL baudrate del puerto funciona a 115200 baudios. El user es `asrob`.
 
+Una vez conectado al dispositivo, se puede configurar el WiFi con la herramienta `nmtui`.
+
 ## Pines
 
 ![pinout](https://user-images.githubusercontent.com/1451819/35337427-7588bc26-011b-11e8-86da-c09966923d58.png)
