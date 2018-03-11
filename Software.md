@@ -8,6 +8,9 @@ Para instalar el software de control del hexápodo hacen falta las siguientes de
 
 # Uso de los dispositivos
 
+Lo primero es inicializar la red de YARP: `yarpserver`
+
+
 * Monitor de baterías (Dispositivo de pruebas):
 
 ```
