@@ -10,6 +10,7 @@
 
 # Robot Remote Configuration
 * https://albeec13.github.io/2017/09/26/raspberry-pi-zero-w-simultaneous-ap-and-managed-mode-wifi/
+* https://github.com/schollz/raspberry-pi-turnkey
 
 # Cool interfaces
 * http://jderobot.org/Tools#UAV_Viewer
